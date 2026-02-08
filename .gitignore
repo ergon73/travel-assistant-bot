@@ -1,0 +1,17 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.db
+logs/
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Документация для разработки (не для репозитория)
+human-readme.md
+genai-readme.md
